@@ -1,0 +1,114 @@
+alias: rate_task
+sequence:
+  - target:
+      entity_id: input_text.task_ratings
+    data:
+      value: >
+        {% set current_value = states('input_text.task_ratings') %} {% if
+        current_value == '' or current_value == 'unknown' %}
+          "{}"
+        {% else %}
+          {% set parsed = none %}
+          {% set is_valid_json = false %}
+          {% if current_value %}
+            {% set parsed = current_value | from_json %}
+            {% set is_valid_json = parsed is mapping %}
+          {% endif %}
+          {% if is_valid_json %}
+            "{{ current_value }}"
+          {% else %}
+            "{}"
+          {% endif %}
+        {% endif %}
+    action: input_text.set_value
+  - data:
+      name: Debug Task Ratings Before Parse
+      message: "Before parsing: {{ states('input_text.task_ratings') }}"
+    action: logbook.log
+  - target:
+      entity_id: input_text.task_ratings
+    data:
+      value: >
+        {% set task_id = (now().timestamp() | int) ~ "_" ~
+        states('input_text.task_name') %} {% set current_value =
+        states('input_text.task_ratings') %} {% set current_ratings = {} %} {%
+        if current_value and current_value != '' and current_value != 'unknown'
+        %}
+          {% set parsed = none %}
+          {% set is_valid_json = false %}
+          {% set parsed = current_value | from_json %}
+          {% set is_valid_json = parsed is mapping %}
+          {% if is_valid_json %}
+            {% set current_ratings = parsed %}
+          {% endif %}
+        {% endif %} {% set new_entry = {task_id: {'Steffen': 0, 'Steffi': 0,
+        'Jason': 0, 'Tyler': 0}} %} {% set new_ratings = dict(current_ratings |
+        default({}) | dictsort + new_entry | dictsort) %} "{{ new_ratings |
+        to_json }}"
+    action: input_text.set_value
+  - data:
+      name: Debug Task Ratings After Parse
+      message: "After parsing: {{ states('input_text.task_ratings') }}"
+    action: logbook.log
+  - condition: template
+    value_template: "{{ states('input_text.task_name') | length > 0 }}"
+  - target:
+      entity_id: todo.{{ states('input_select.task_member').lower() }}
+    data:
+      item: "{{ states('input_text.task_name') }}"
+      due_date: |
+        {% if is_state('input_boolean.task_deadline', 'on') %}
+          {% set due_date = states('input_datetime.task_due_date') %}
+          {% if due_date and due_date != '' %}
+            "{{ due_date }}"
+          {% else %}
+            null
+          {% endif %}
+        {% else %}
+          null
+        {% endif %}
+      description: >
+        {% set task_id = (now().timestamp() | int) ~ "_" ~
+        states('input_text.task_name') %} Prio:{{
+        states('input_number.task_priority') | int }} | TaskID:{{ task_id }}
+    action: todo.add_item
+  - repeat:
+      for_each:
+        - Steffen
+        - Steffi
+        - Jason
+        - Tyler
+      sequence:
+        - condition: template
+          value_template: "{{ repeat.item != states('input_select.task_member') }}"
+        - target:
+            entity_id: todo.{{ repeat.item.lower() }}
+          data:
+            item: "Bewerte: {{ states('input_text.task_name') }}"
+            description: >
+              {% set task_id = (now().timestamp() | int) ~ "_" ~
+              states('input_text.task_name') %} TaskID:{{ task_id }}
+          action: todo.add_item
+  - target:
+      entity_id: input_text.task_name
+    data:
+      value: ""
+    action: input_text.set_value
+  - target:
+      entity_id: input_select.task_member
+    data:
+      option: Steffen
+    action: input_select.select_option
+  - target:
+      entity_id: input_number.task_priority
+    data:
+      value: 3
+    action: input_number.set_value
+  - target:
+      entity_id: input_boolean.task_deadline
+    action: input_boolean.turn_off
+  - target:
+      entity_id: input_datetime.task_due_date
+    data:
+      date: "{{ now().strftime('%Y-%m-%d') }}"
+    action: input_datetime.set_datetime

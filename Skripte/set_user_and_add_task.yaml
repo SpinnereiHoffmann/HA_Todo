@@ -1,0 +1,68 @@
+alias: set_user_and_add_task
+mode: single
+sequence:
+  - data:
+      entity_id: input_text.current_user_id
+      value: "{{ context.user_id }}"
+    action: input_text.set_value
+  - variables:
+      creator_id: "{{ states('input_text.current_user_id') }}"
+      user_mapping:
+        77b43acaeae24df5b8e96c2feed56608: Steffen
+        8445b91b07574cd598745e86e8df7987: Steffen
+        1ea915c882c2456e9bff2ff98a18e49f: Steffi
+        b82181604f90457ea779230d253e6419: Jason
+        a933b9683ad94c62822a42f8cebdae60: Tyler
+        e42dcb1ad4e54cf9be4d7c9fa37f7ef1: Neela
+      creator_name: >-
+        {{ user_mapping[creator_id] if creator_id in user_mapping else
+        'Unbekannt' }}
+  - data:
+      entity_id: input_text.creator_id
+      value: "{{ creator_name }}"
+    action: input_text.set_value
+  - data:
+      entity_id: input_text.task_id
+      value: "{{ now().timestamp()|int }}_{{ states('input_text.task_name') }}"
+    action: input_text.set_value
+  - choose:
+      - conditions:
+          - condition: template
+            value_template: "{{ is_state('input_boolean.task_deadline','on') }}"
+        sequence:
+          - data:
+              entity_id: todo.{{ states('input_select.task_member')|lower }}
+              item: "{{ states('input_text.task_name') }}"
+              due_date: "{{ states('input_datetime.task_due_date') }}"
+              description: TaskID:{{ states('input_text.task_id') }}
+            action: todo.add_item
+      - conditions:
+          - condition: template
+            value_template: "{{ not is_state('input_boolean.task_deadline','on') }}"
+        sequence:
+          - data:
+              entity_id: todo.{{ states('input_select.task_member')|lower }}
+              item: "{{ states('input_text.task_name') }}"
+              description: >-
+                Score:{{ states('input_number.task_score')|int }} | TaskID:{{
+                states('input_text.task_id') }}
+            action: todo.add_item
+          - repeat:
+              for_each:
+                - Steffen
+                - Steffi
+                - Jason
+                - Tyler
+                - Neela
+              sequence:
+                - condition: template
+                  value_template: "{{ repeat.item != creator_name }}"
+                - data:
+                    entity_id: todo.{{ repeat.item|lower }}
+                    item: "Bewerte: {{ states('input_text.task_name') }}"
+                    description: TaskID:{{ states('input_text.task_id') }}
+                  action: todo.add_item
+  - delay: "00:00:01"
+  - target:
+      entity_id: automation.sammle_todos_in_json
+    action: automation.trigger

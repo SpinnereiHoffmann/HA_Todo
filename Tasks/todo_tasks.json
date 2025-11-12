@@ -1,0 +1,592 @@
+
+jason
+0
+description	"TaskID:1745524890_Durchschnittspreise pro Monat in HA berechnen"
+status	"needs_action"
+summary	"Bewerte: Durchschnittspreise pro Monat in HA berechnen"
+uid	"e9fb0a2a-2146-11f0-b018-2ccf671548f2"
+1
+description	"TaskID:1745524939_Tibber Strompreisvorhersage in HA integrieren"
+status	"needs_action"
+summary	"Bewerte: Tibber Strompreisvorhersage in HA integrieren"
+uid	"0724c15e-2147-11f0-b018-2ccf671548f2"
+2
+description	"TaskID:1745524968_Jason und Tyler Accounts auf NAS anlegen"
+status	"needs_action"
+summary	"Bewerte: Jason und Tyler Accounts auf NAS anlegen"
+uid	"189600b0-2147-11f0-b018-2ccf671548f2"
+3
+description	"TaskID:1745524987_Fanatec Treiber für Linux"
+status	"needs_action"
+summary	"Bewerte: Fanatec Treiber für Linux"
+uid	"23a2cefc-2147-11f0-b018-2ccf671548f2"
+4
+description	"TaskID:1745525019_FritzBox Geräte aussortieren"
+status	"needs_action"
+summary	"Bewerte: FritzBox Geräte aussortieren"
+uid	"3717d266-2147-11f0-b018-2ccf671548f2"
+5
+description	"TaskID:1745525037_NAS automatisch herunterfahren (GitHub EventGhost?!)"
+status	"needs_action"
+summary	"Bewerte: NAS automatisch herunterfahren (GitHub EventGhost?!)"
+uid	"41db89ae-2147-11f0-b018-2ccf671548f2"
+6
+description	"TaskID:1745525059_Rollläden als Hitzeschutz einsetzen"
+status	"needs_action"
+summary	"Bewerte: Rollläden als Hitzeschutz einsetzen"
+uid	"4e6bb220-2147-11f0-b018-2ccf671548f2"
+7
+description	"TaskID:1745525077_Poolpumpe Aquara Stecker wärmebedingt steuern"
+status	"needs_action"
+summary	"Bewerte: Poolpumpe Aquara Stecker wärmebedingt steuern"
+uid	"5950a31c-2147-11f0-b018-2ccf671548f2"
+8
+description	"TaskID:1745525093_Familienkalender in HA integrieren"
+status	"needs_action"
+summary	"Bewerte: Familienkalender in HA integrieren"
+uid	"632651d4-2147-11f0-b018-2ccf671548f2"
+9
+description	"TaskID:1745525110_TV Fernbedienung in HA einbauen"
+status	"needs_action"
+summary	"Bewerte: TV Fernbedienung in HA einbauen"
+uid	"6d3b8946-2147-11f0-b018-2ccf671548f2"
+10
+description	"TaskID:1745525129_Shutter Cards (Rolladenkarten mit %) in HA"
+status	"needs_action"
+summary	"Bewerte: Shutter Cards (Rolladenkarten mit %) in HA"
+uid	"782f9e50-2147-11f0-b018-2ccf671548f2"
+11
+description	"TaskID:1745525154_Smartwatch in HA einbinden"
+status	"needs_action"
+summary	"Bewerte: Smartwatch in HA einbinden"
+uid	"8771604c-2147-11f0-b018-2ccf671548f2"
+12
+description	"TaskID:1745525168_Brille kaufen"
+status	"needs_action"
+summary	"Bewerte: Brille kaufen"
+uid	"8f7a7ad0-2147-11f0-b018-2ccf671548f2"
+13
+description	"TaskID:1745525181_TüV Anhänger machen"
+status	"needs_action"
+summary	"Bewerte: TüV Anhänger machen"
+uid	"972a8266-2147-11f0-b018-2ccf671548f2"
+14
+description	"TaskID:1745525193_Lautsprecher umhängen"
+status	"needs_action"
+summary	"Bewerte: Lautsprecher umhängen"
+uid	"9e4e3538-2147-11f0-b018-2ccf671548f2"
+15
+description	"TaskID:1745525207_Silikonfugen Badezimmer"
+status	"needs_action"
+summary	"Bewerte: Silikonfugen Badezimmer"
+uid	"a70fd398-2147-11f0-b018-2ccf671548f2"
+16
+description	"TaskID:1745525225_LED Beleuchtung an Rollläden automatisch schalten"
+status	"needs_action"
+summary	"Bewerte: LED Beleuchtung an Rollläden automatisch schalten"
+uid	"b1e5beae-2147-11f0-b018-2ccf671548f2"
+17
+description	"TaskID:1745525242_Heizung per LAN anschließen"
+status	"needs_action"
+summary	"Bewerte: Heizung per LAN anschließen"
+uid	"bb7f8c9c-2147-11f0-b018-2ccf671548f2"
+18
+description	"TaskID:1745525260_Aktiendepot füllen und nutzen (niedriges Risiko)"
+status	"needs_action"
+summary	"Bewerte: Aktiendepot füllen und nutzen (niedriges Risiko)"
+uid	"c640a206-2147-11f0-b018-2ccf671548f2"
+19
+description	"TaskID:1745525758_Windows wieder lauffähig machen"
+status	"needs_action"
+summary	"Bewerte: Windows wieder lauffähig machen"
+uid	"ef1fe99c-2148-11f0-b018-2ccf671548f2"
+20
+description	"TaskID:1745648868_Reifen wechseln Opel"
+status	"needs_action"
+summary	"Bewerte: Reifen wechseln Opel"
+uid	"929814d6-2267-11f0-bf35-2ccf671548f2"
+21
+description	"TaskID:1745650734_Liste: Bewertung einbinden"
+status	"needs_action"
+summary	"Bewerte: Liste: Bewertung einbinden"
+uid	"ea8c1044-226b-11f0-bf35-2ccf671548f2"
+22
+description	"TaskID:1745650866_Liste: Aktualisierung prüfen"
+status	"needs_action"
+summary	"Bewerte: Liste: Aktualisierung prüfen"
+uid	"398a354a-226c-11f0-bf35-2ccf671548f2"
+23
+description	"TaskID:1745650895_Liste: Textbox leeren"
+status	"needs_action"
+summary	"Bewerte: Liste: Textbox leeren"
+uid	"4ae38594-226c-11f0-bf35-2ccf671548f2"
+24
+description	"TaskID:1745765979_Liste: Bewerte: bla bla -> für Steffen"
+status	"needs_action"
+summary	"Bewerte: Liste: Bewerte: bla bla -> für Steffen"
+uid	"3e06499e-2378-11f0-8a1e-2ccf671548f2"
+25
+description	"TaskID:1745767488_Liste: dynamisch rows erzeugen"
+status	"needs_action"
+summary	"Bewerte: Liste: dynamisch rows erzeugen"
+uid	"c1aa96ee-237b-11f0-8a1e-2ccf671548f2"
+26
+description	"TaskID:1745779064_test (erledigt)"
+status	"needs_action"
+summary	"Bewerte: test (erledigt)"
+uid	"b55d3674-2396-11f0-8a1e-2ccf671548f2"
+27
+description	"TaskID:1759255217_Test"
+status	"needs_action"
+summary	"Bewerte: Test"
+uid	"52798682-9e27-11f0-9e41-2ccf671548f2"
+28
+description	"TaskID:1759258128_neuer Test"
+status	"needs_action"
+summary	"Bewerte: neuer Test"
+uid	"19a51356-9e2e-11f0-9e41-2ccf671548f2"
+29
+description	"TaskID:1759261118_Rasen mähen"
+status	"needs_action"
+summary	"Bewerte: Rasen mähen"
+uid	"0ff225a4-9e35-11f0-9e41-2ccf671548f2"
+30
+description	"Score:5 | TaskID:1759261118_Rasen mähen"
+status	"needs_action"
+summary	"Rasen mähen"
+uid	"0fee2f9e-9e35-11f0-9e41-2ccf671548f2"
+neela
+0
+description	"TaskID:1759258128_neuer Test"
+status	"needs_action"
+summary	"Bewerte: neuer Test"
+uid	"19a8c348-9e2e-11f0-9e41-2ccf671548f2"
+1
+description	"TaskID:1759261118_Rasen mähen"
+status	"needs_action"
+summary	"Bewerte: Rasen mähen"
+uid	"0ff614f2-9e35-11f0-9e41-2ccf671548f2"
+steffen
+0
+description	"TaskID:1759254530_TüV Opel machen"
+due	"2025-10-31"
+status	"needs_action"
+summary	"TüV Opel machen"
+uid	"b9186806-9e25-11f0-9e41-2ccf671548f2"
+1
+description	"Score:5 | TaskID:1759258128_neuer Test"
+status	"needs_action"
+summary	"neuer Test"
+uid	"199e3d42-9e2e-11f0-9e41-2ccf671548f2"
+2
+description	"Score:5 | TaskID:1745767488_Liste: dynamisch rows erzeugen"
+status	"needs_action"
+summary	"Liste: dynamisch rows erzeugen"
+uid	"c1a5a0d0-237b-11f0-8a1e-2ccf671548f2"
+3
+description	"Score:5 | TaskID:1745650895_Liste: Textbox leeren"
+status	"needs_action"
+summary	"Liste: Textbox leeren"
+uid	"4adfef24-226c-11f0-bf35-2ccf671548f2"
+4
+description	"Score:5 | TaskID:1745650866_Liste: Aktualisierung prüfen"
+status	"needs_action"
+summary	"Liste: Aktualisierung prüfen"
+uid	"398609a2-226c-11f0-bf35-2ccf671548f2"
+5
+description	"Score:5 | TaskID:1745650734_Liste: Bewertung einbinden"
+status	"needs_action"
+summary	"Liste: Bewertung einbinden"
+uid	"ea885f76-226b-11f0-bf35-2ccf671548f2"
+6
+description	"Score:5 | TaskID:1745524987_Fanatec Treiber für Linux"
+status	"needs_action"
+summary	"Fanatec Treiber für Linux"
+uid	"23a03e80-2147-11f0-b018-2ccf671548f2"
+7
+description	"Score:4 | TaskID:1745525193_Lautsprecher umhängen"
+status	"needs_action"
+summary	"Lautsprecher umhängen"
+uid	"9e4b36f8-2147-11f0-b018-2ccf671548f2"
+8
+description	"Score:4 | TaskID:1745525093_Familienkalender in HA integrieren"
+status	"needs_action"
+summary	"Familienkalender in HA integrieren"
+uid	"63239a8e-2147-11f0-b018-2ccf671548f2"
+9
+description	"Score:4 | TaskID:1745525019_FritzBox Geräte aussortieren"
+status	"needs_action"
+summary	"FritzBox Geräte aussortieren"
+uid	"3715435c-2147-11f0-b018-2ccf671548f2"
+10
+description	"Score:4 | TaskID:1745524939_Tibber Strompreisvorhersage in HA integrieren"
+status	"needs_action"
+summary	"Tibber Strompreisvorhersage in HA integrieren"
+uid	"072265a8-2147-11f0-b018-2ccf671548f2"
+11
+description	"Score:3 | TaskID:1745525758_Windows wieder lauffähig machen"
+status	"needs_action"
+summary	"Windows wieder lauffähig machen"
+uid	"ef1d466a-2148-11f0-b018-2ccf671548f2"
+12
+description	"Score:3 | TaskID:1745525181_TüV Anhänger machen"
+status	"needs_action"
+summary	"TüV Anhänger machen"
+uid	"97277ca6-2147-11f0-b018-2ccf671548f2"
+13
+description	"Score:3 | TaskID:1745524968_Jason und Tyler Accounts auf NAS anlegen"
+status	"needs_action"
+summary	"Jason und Tyler Accounts auf NAS anlegen"
+uid	"1892fa78-2147-11f0-b018-2ccf671548f2"
+14
+description	"Score:3 | TaskID:1744735424_3d Drucker in HA einbinden"
+status	"needs_action"
+summary	"3d Drucker in HA einbinden"
+uid	"cbd67280-1a18-11f0-a001-2ccf671548f2"
+15
+description	"Score:2 | TaskID:1745525260_Aktiendepot füllen und nutzen (niedriges Risiko)"
+status	"needs_action"
+summary	"Aktiendepot füllen und nutzen (niedriges Risiko)"
+uid	"c63d874c-2147-11f0-b018-2ccf671548f2"
+16
+description	"Score:2 | TaskID:1745525207_Silikonfugen Badezimmer"
+status	"needs_action"
+summary	"Silikonfugen Badezimmer"
+uid	"a70cb262-2147-11f0-b018-2ccf671548f2"
+17
+description	"Score:2 | TaskID:1745525154_Smartwatch in HA einbinden"
+status	"needs_action"
+summary	"Smartwatch in HA einbinden"
+uid	"876e0f1e-2147-11f0-b018-2ccf671548f2"
+18
+description	"Score:2 | TaskID:1745525110_TV Fernbedienung in HA einbauen"
+status	"needs_action"
+summary	"TV Fernbedienung in HA einbauen"
+uid	"6d38ce68-2147-11f0-b018-2ccf671548f2"
+19
+description	"Score:2 | TaskID:1745525059_Rollläden als Hitzeschutz einsetzen"
+status	"needs_action"
+summary	"Rollläden als Hitzeschutz einsetzen"
+uid	"4e68e46e-2147-11f0-b018-2ccf671548f2"
+20
+description	"Score:2 | TaskID:1745525037_NAS automatisch herunterfahren (GitHub EventGhost?!)"
+status	"needs_action"
+summary	"NAS automatisch herunterfahren (GitHub EventGhost?!)"
+uid	"41d8b260-2147-11f0-b018-2ccf671548f2"
+21
+description	"Score:2 | TaskID:1745524890_Durchschnittspreise pro Monat in HA berechnen"
+status	"needs_action"
+summary	"Durchschnittspreise pro Monat in HA berechnen"
+uid	"e9f88278-2146-11f0-b018-2ccf671548f2"
+22
+description	"Score:1 | TaskID:1745525168_Brille kaufen"
+status	"needs_action"
+summary	"Brille kaufen"
+uid	"8f777b28-2147-11f0-b018-2ccf671548f2"
+23
+description	"Score:1 | TaskID:1745525129_Shutter Cards (Rolladenkarten mit %) in HA"
+status	"needs_action"
+summary	"Shutter Cards (Rolladenkarten mit %) in HA"
+uid	"7826acc8-2147-11f0-b018-2ccf671548f2"
+steffi
+0
+description	"TaskID:1745524890_Durchschnittspreise pro Monat in HA berechnen"
+status	"needs_action"
+summary	"Bewerte: Durchschnittspreise pro Monat in HA berechnen"
+uid	"e9fa30d2-2146-11f0-b018-2ccf671548f2"
+1
+description	"TaskID:1745524939_Tibber Strompreisvorhersage in HA integrieren"
+status	"needs_action"
+summary	"Bewerte: Tibber Strompreisvorhersage in HA integrieren"
+uid	"0724043a-2147-11f0-b018-2ccf671548f2"
+2
+description	"TaskID:1745524968_Jason und Tyler Accounts auf NAS anlegen"
+status	"needs_action"
+summary	"Bewerte: Jason und Tyler Accounts auf NAS anlegen"
+uid	"18953c48-2147-11f0-b018-2ccf671548f2"
+3
+description	"TaskID:1745524987_Fanatec Treiber für Linux"
+status	"needs_action"
+summary	"Bewerte: Fanatec Treiber für Linux"
+uid	"23a1f3d8-2147-11f0-b018-2ccf671548f2"
+4
+description	"TaskID:1745525019_FritzBox Geräte aussortieren"
+status	"needs_action"
+summary	"Bewerte: FritzBox Geräte aussortieren"
+uid	"3716fa44-2147-11f0-b018-2ccf671548f2"
+5
+description	"TaskID:1745525037_NAS automatisch herunterfahren (GitHub EventGhost?!)"
+status	"needs_action"
+summary	"Bewerte: NAS automatisch herunterfahren (GitHub EventGhost?!)"
+uid	"41daa390-2147-11f0-b018-2ccf671548f2"
+6
+description	"TaskID:1745525059_Rollläden als Hitzeschutz einsetzen"
+status	"needs_action"
+summary	"Bewerte: Rollläden als Hitzeschutz einsetzen"
+uid	"4e6acc02-2147-11f0-b018-2ccf671548f2"
+7
+description	"TaskID:1745525077_Poolpumpe Aquara Stecker wärmebedingt steuern"
+status	"needs_action"
+summary	"Bewerte: Poolpumpe Aquara Stecker wärmebedingt steuern"
+uid	"594fbccc-2147-11f0-b018-2ccf671548f2"
+8
+description	"TaskID:1745525093_Familienkalender in HA integrieren"
+status	"needs_action"
+summary	"Bewerte: Familienkalender in HA integrieren"
+uid	"632557e8-2147-11f0-b018-2ccf671548f2"
+9
+description	"TaskID:1745525110_TV Fernbedienung in HA einbauen"
+status	"needs_action"
+summary	"Bewerte: TV Fernbedienung in HA einbauen"
+uid	"6d3a88f2-2147-11f0-b018-2ccf671548f2"
+10
+description	"TaskID:1745525129_Shutter Cards (Rolladenkarten mit %) in HA"
+status	"needs_action"
+summary	"Bewerte: Shutter Cards (Rolladenkarten mit %) in HA"
+uid	"782ea914-2147-11f0-b018-2ccf671548f2"
+11
+description	"TaskID:1745525154_Smartwatch in HA einbinden"
+status	"needs_action"
+summary	"Bewerte: Smartwatch in HA einbinden"
+uid	"87705396-2147-11f0-b018-2ccf671548f2"
+12
+description	"TaskID:1745525168_Brille kaufen"
+status	"needs_action"
+summary	"Bewerte: Brille kaufen"
+uid	"8f796d7a-2147-11f0-b018-2ccf671548f2"
+13
+description	"TaskID:1745525181_TüV Anhänger machen"
+status	"needs_action"
+summary	"Bewerte: TüV Anhänger machen"
+uid	"9729687c-2147-11f0-b018-2ccf671548f2"
+14
+description	"TaskID:1745525193_Lautsprecher umhängen"
+status	"needs_action"
+summary	"Bewerte: Lautsprecher umhängen"
+uid	"9e4d0500-2147-11f0-b018-2ccf671548f2"
+15
+description	"TaskID:1745525207_Silikonfugen Badezimmer"
+status	"needs_action"
+summary	"Bewerte: Silikonfugen Badezimmer"
+uid	"a70e629c-2147-11f0-b018-2ccf671548f2"
+16
+description	"TaskID:1745525225_LED Beleuchtung an Rollläden automatisch schalten"
+status	"needs_action"
+summary	"Bewerte: LED Beleuchtung an Rollläden automatisch schalten"
+uid	"b1e49a74-2147-11f0-b018-2ccf671548f2"
+17
+description	"TaskID:1745525242_Heizung per LAN anschließen"
+status	"needs_action"
+summary	"Bewerte: Heizung per LAN anschließen"
+uid	"bb7e4756-2147-11f0-b018-2ccf671548f2"
+18
+description	"TaskID:1745525260_Aktiendepot füllen und nutzen (niedriges Risiko)"
+status	"needs_action"
+summary	"Bewerte: Aktiendepot füllen und nutzen (niedriges Risiko)"
+uid	"c63f6364-2147-11f0-b018-2ccf671548f2"
+19
+description	"TaskID:1745525758_Windows wieder lauffähig machen"
+status	"needs_action"
+summary	"Bewerte: Windows wieder lauffähig machen"
+uid	"ef1e9a92-2148-11f0-b018-2ccf671548f2"
+20
+description	"TaskID:1745648868_Reifen wechseln Opel"
+status	"needs_action"
+summary	"Bewerte: Reifen wechseln Opel"
+uid	"92967040-2267-11f0-bf35-2ccf671548f2"
+21
+description	"TaskID:1745650734_Liste: Bewertung einbinden"
+status	"needs_action"
+summary	"Bewerte: Liste: Bewertung einbinden"
+uid	"ea8a8ba2-226b-11f0-bf35-2ccf671548f2"
+22
+description	"TaskID:1745650866_Liste: Aktualisierung prüfen"
+status	"needs_action"
+summary	"Bewerte: Liste: Aktualisierung prüfen"
+uid	"3988c250-226c-11f0-bf35-2ccf671548f2"
+23
+description	"TaskID:1745650895_Liste: Textbox leeren"
+status	"needs_action"
+summary	"Bewerte: Liste: Textbox leeren"
+uid	"4ae20e12-226c-11f0-bf35-2ccf671548f2"
+24
+description	"TaskID:1745765979_Liste: Bewerte: bla bla -> für Steffen"
+status	"needs_action"
+summary	"Bewerte: Liste: Bewerte: bla bla -> für Steffen"
+uid	"3e04d4c4-2378-11f0-8a1e-2ccf671548f2"
+25
+description	"TaskID:1745767488_Liste: dynamisch rows erzeugen"
+status	"needs_action"
+summary	"Bewerte: Liste: dynamisch rows erzeugen"
+uid	"c1a94410-237b-11f0-8a1e-2ccf671548f2"
+26
+description	"TaskID:1745779064_test (erledigt)"
+status	"needs_action"
+summary	"Bewerte: test (erledigt)"
+uid	"b55bad4a-2396-11f0-8a1e-2ccf671548f2"
+27
+description	"TaskID:1759255217_Test"
+status	"needs_action"
+summary	"Bewerte: Test"
+uid	"5277b80c-9e27-11f0-9e41-2ccf671548f2"
+28
+description	"TaskID:1759258128_neuer Test"
+status	"needs_action"
+summary	"Bewerte: neuer Test"
+uid	"19a2d3de-9e2e-11f0-9e41-2ccf671548f2"
+29
+description	"TaskID:1759261118_Rasen mähen"
+status	"needs_action"
+summary	"Bewerte: Rasen mähen"
+uid	"0ff04e32-9e35-11f0-9e41-2ccf671548f2"
+tyler
+0
+description	"TaskID:1745524890_Durchschnittspreise pro Monat in HA berechnen"
+status	"needs_action"
+summary	"Bewerte: Durchschnittspreise pro Monat in HA berechnen"
+uid	"e9fbc3a2-2146-11f0-b018-2ccf671548f2"
+1
+description	"TaskID:1745524939_Tibber Strompreisvorhersage in HA integrieren"
+status	"needs_action"
+summary	"Bewerte: Tibber Strompreisvorhersage in HA integrieren"
+uid	"07257540-2147-11f0-b018-2ccf671548f2"
+2
+description	"TaskID:1745524968_Jason und Tyler Accounts auf NAS anlegen"
+status	"needs_action"
+summary	"Bewerte: Jason und Tyler Accounts auf NAS anlegen"
+uid	"1896b92e-2147-11f0-b018-2ccf671548f2"
+3
+description	"TaskID:1745524987_Fanatec Treiber für Linux"
+status	"needs_action"
+summary	"Bewerte: Fanatec Treiber für Linux"
+uid	"23a38310-2147-11f0-b018-2ccf671548f2"
+4
+description	"TaskID:1745525019_FritzBox Geräte aussortieren"
+status	"needs_action"
+summary	"Bewerte: FritzBox Geräte aussortieren"
+uid	"37189afc-2147-11f0-b018-2ccf671548f2"
+5
+description	"TaskID:1745525037_NAS automatisch herunterfahren (GitHub EventGhost?!)"
+status	"needs_action"
+summary	"Bewerte: NAS automatisch herunterfahren (GitHub EventGhost?!)"
+uid	"41dc54d8-2147-11f0-b018-2ccf671548f2"
+6
+description	"TaskID:1745525059_Rollläden als Hitzeschutz einsetzen"
+status	"needs_action"
+summary	"Bewerte: Rollläden als Hitzeschutz einsetzen"
+uid	"4e6cdc90-2147-11f0-b018-2ccf671548f2"
+7
+description	"TaskID:1745525077_Poolpumpe Aquara Stecker wärmebedingt steuern"
+status	"needs_action"
+summary	"Bewerte: Poolpumpe Aquara Stecker wärmebedingt steuern"
+uid	"5951783c-2147-11f0-b018-2ccf671548f2"
+8
+description	"TaskID:1745525093_Familienkalender in HA integrieren"
+status	"needs_action"
+summary	"Bewerte: Familienkalender in HA integrieren"
+uid	"63273d7e-2147-11f0-b018-2ccf671548f2"
+9
+description	"TaskID:1745525110_TV Fernbedienung in HA einbauen"
+status	"needs_action"
+summary	"Bewerte: TV Fernbedienung in HA einbauen"
+uid	"6d3c7c98-2147-11f0-b018-2ccf671548f2"
+10
+description	"TaskID:1745525129_Shutter Cards (Rolladenkarten mit %) in HA"
+status	"needs_action"
+summary	"Bewerte: Shutter Cards (Rolladenkarten mit %) in HA"
+uid	"783096b6-2147-11f0-b018-2ccf671548f2"
+11
+description	"TaskID:1745525154_Smartwatch in HA einbinden"
+status	"needs_action"
+summary	"Bewerte: Smartwatch in HA einbinden"
+uid	"87726e74-2147-11f0-b018-2ccf671548f2"
+12
+description	"TaskID:1745525168_Brille kaufen"
+status	"needs_action"
+summary	"Bewerte: Brille kaufen"
+uid	"8f7b7ebc-2147-11f0-b018-2ccf671548f2"
+13
+description	"TaskID:1745525181_TüV Anhänger machen"
+status	"needs_action"
+summary	"Bewerte: TüV Anhänger machen"
+uid	"972b90c0-2147-11f0-b018-2ccf671548f2"
+14
+description	"TaskID:1745525193_Lautsprecher umhängen"
+status	"needs_action"
+summary	"Bewerte: Lautsprecher umhängen"
+uid	"9e4f8604-2147-11f0-b018-2ccf671548f2"
+15
+description	"TaskID:1745525207_Silikonfugen Badezimmer"
+status	"needs_action"
+summary	"Bewerte: Silikonfugen Badezimmer"
+uid	"a711386e-2147-11f0-b018-2ccf671548f2"
+16
+description	"TaskID:1745525225_LED Beleuchtung an Rollläden automatisch schalten"
+status	"needs_action"
+summary	"Bewerte: LED Beleuchtung an Rollläden automatisch schalten"
+uid	"b1e70fd4-2147-11f0-b018-2ccf671548f2"
+17
+description	"TaskID:1745525242_Heizung per LAN anschließen"
+status	"needs_action"
+summary	"Bewerte: Heizung per LAN anschließen"
+uid	"bb80ea92-2147-11f0-b018-2ccf671548f2"
+18
+description	"TaskID:1745525260_Aktiendepot füllen und nutzen (niedriges Risiko)"
+status	"needs_action"
+summary	"Bewerte: Aktiendepot füllen und nutzen (niedriges Risiko)"
+uid	"c641ffde-2147-11f0-b018-2ccf671548f2"
+19
+description	"TaskID:1745525758_Windows wieder lauffähig machen"
+status	"needs_action"
+summary	"Bewerte: Windows wieder lauffähig machen"
+uid	"ef213fae-2148-11f0-b018-2ccf671548f2"
+20
+description	"TaskID:1745648868_Reifen wechseln Opel"
+status	"needs_action"
+summary	"Bewerte: Reifen wechseln Opel"
+uid	"92996f2a-2267-11f0-bf35-2ccf671548f2"
+21
+description	"TaskID:1745650734_Liste: Bewertung einbinden"
+status	"needs_action"
+summary	"Bewerte: Liste: Bewertung einbinden"
+uid	"ea8d8186-226b-11f0-bf35-2ccf671548f2"
+22
+description	"TaskID:1745650866_Liste: Aktualisierung prüfen"
+status	"needs_action"
+summary	"Bewerte: Liste: Aktualisierung prüfen"
+uid	"398ba2d6-226c-11f0-bf35-2ccf671548f2"
+23
+description	"TaskID:1745650895_Liste: Textbox leeren"
+status	"needs_action"
+summary	"Bewerte: Liste: Textbox leeren"
+uid	"4ae4f9ec-226c-11f0-bf35-2ccf671548f2"
+24
+description	"TaskID:1745765979_Liste: Bewerte: bla bla -> für Steffen"
+status	"needs_action"
+summary	"Bewerte: Liste: Bewerte: bla bla -> für Steffen"
+uid	"3e07abae-2378-11f0-8a1e-2ccf671548f2"
+25
+description	"TaskID:1745767488_Liste: dynamisch rows erzeugen"
+status	"needs_action"
+summary	"Bewerte: Liste: dynamisch rows erzeugen"
+uid	"c1ac1942-237b-11f0-8a1e-2ccf671548f2"
+26
+description	"TaskID:1745779064_test (erledigt)"
+status	"needs_action"
+summary	"Bewerte: test (erledigt)"
+uid	"b55eb652-2396-11f0-8a1e-2ccf671548f2"
+27
+description	"TaskID:1759255217_Test"
+status	"needs_action"
+summary	"Bewerte: Test"
+uid	"527b67a4-9e27-11f0-9e41-2ccf671548f2"
+28
+description	"TaskID:1759258128_neuer Test"
+status	"needs_action"
+summary	"Bewerte: neuer Test"
+uid	"19a6ed66-9e2e-11f0-9e41-2ccf671548f2"
+29
+description	"TaskID:1759261118_Rasen mähen"
+status	"needs_action"
+summary	"Bewerte: Rasen mähen"
+uid	"0ff426ce-9e35-11f0-9e41-2ccf671548f2"

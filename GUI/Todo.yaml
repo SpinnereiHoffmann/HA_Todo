@@ -1,0 +1,91 @@
+type: sections
+max_columns: 3
+title: Todo
+path: todo
+icon: mdi:clipboard-list
+sections:
+  - type: grid
+    cards:
+      - type: heading
+        heading: Aufgabe erstellen
+        heading_style: title
+      - type: vertical-stack
+        cards:
+          - type: entities
+            entities:
+              - entity: input_select.task_member
+                name: Mitglied
+              - entity: input_text.task_name
+                name: Aufgabe
+              - entity: input_boolean.task_deadline
+                name: Deadline
+              - type: custom:state-switch
+                entity: input_boolean.task_deadline
+                states:
+                  "on":
+                    type: entities
+                    entities:
+                      - entity: input_datetime.task_due_date
+                        name: Fälligkeitsdatum
+                  "off":
+                    type: entities
+                    entities:
+                      - entity: input_number.task_score
+                        name: Punkte (1-5, 5=höchste)
+          - show_name: true
+            show_icon: true
+            type: button
+            name: Aufgabe erstellen
+            icon: mdi:plus
+            icon_height: 32px
+            tap_action:
+              action: call-service
+              service: script.turn_on
+              service_data:
+                entity_id: script.set_user_and_add_task
+        grid_options:
+          columns: 24
+          rows: auto
+      - type: vertical-stack
+        cards:
+          - type: entity
+            entity: input_text.current_user_id
+            name: Aktuell angemeldete User-ID
+          - show_name: true
+            show_icon: true
+            type: button
+            name: User-ID abrufen
+            icon: mdi:account-search
+            tap_action:
+              action: call-service
+              service: script.zeige_angemeldete_user_id
+            icon_height: 32px
+    column_span: 1
+  - type: grid
+    cards:
+      - type: heading
+        heading: Aufgabe bewerten
+        heading_style: title
+      - type: vertical-stack
+        cards:
+          - type: entities
+            entities:
+              - entity: input_select.task_to_rate
+                name: Aufgabe zum Bewerten
+              - entity: input_number.rating
+                name: Bewertung (1-5, 5=höchste)
+          - show_name: true
+            show_icon: true
+            type: button
+            name: Bewertung abgeben
+            tap_action:
+              action: call-service
+              service: script.rate_task
+            icon: mdi:check
+            icon_height: 32px
+        grid_options:
+          columns: 24
+          rows: auto
+    column_span: 1
+cards: []
+dense_section_placement: true

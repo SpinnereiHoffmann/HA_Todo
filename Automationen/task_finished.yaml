@@ -1,0 +1,18 @@
+alias: task_finished
+description: ""
+triggers:
+  - trigger: webhook
+    allowed_methods:
+      - POST
+      - PUT
+    local_only: true
+    webhook_id: complete_task
+conditions: []
+actions:
+  - action: input_boolean.turn_on
+    data: {}
+  - action: persistent_notification.create
+    metadata: {}
+    data:
+      message: "Aufgabe erledigt: {{ trigger.json.task_id }}"
+mode: single

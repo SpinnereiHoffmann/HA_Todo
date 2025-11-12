@@ -1,0 +1,9 @@
+alias: Zeige angemeldete User-ID
+mode: single
+sequence:
+  - target:
+      entity_id: input_text.current_user_id
+    data:
+      value: "{{ context.user_id }}"
+    action: input_text.set_value
+description: ""

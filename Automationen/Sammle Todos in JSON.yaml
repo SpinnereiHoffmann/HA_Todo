@@ -1,0 +1,55 @@
+alias: Sammle Todos in JSON
+triggers:
+  - event_type: call_service
+    event_data:
+      domain: script
+      service: set_user_and_add_task
+    trigger: event
+actions:
+  - repeat:
+      for_each: "{{ lists }}"
+      sequence:
+        - data:
+            entity_id: "{{ repeat.item }}"
+          response_variable: items_response
+          action: todo.get_items
+        - variables:
+            user: "{{ repeat.item.split('.')[-1] }}"
+            raw_items: "{{ items_response.get(repeat.item, {}).get('items', []) }}"
+            bewertungen: >
+              {{ raw_items | selectattr('summary', 'search', '^Bewerte:') | list
+              }}
+            with_due: |
+              {{ raw_items
+                 | rejectattr('summary', 'search', '^Bewerte:')
+                 | selectattr('due', 'defined')
+                 | selectattr('due')
+                 | sort(attribute='due') | list }}
+            with_score: |
+              {{ raw_items
+                 | rejectattr('summary', 'search', '^Bewerte:')
+                 | rejectattr('due', 'defined')
+                 | selectattr('description', 'search', 'Score:')
+                 | sort(attribute='description', reverse=true) | list }}
+            others: |
+              {{ raw_items
+                 | rejectattr('summary', 'search', '^Bewerte:')
+                 | rejectattr('due', 'defined')
+                 | rejectattr('description', 'search', 'Score:')
+                 | sort(attribute='summary') | list }}
+            sorted_items: |
+              {{ bewertungen + with_due + with_score + others }}
+            results: |
+              {{ dict(results, **{ user: sorted_items }) }}
+  - data:
+      payload: "{{ results | tojson(indent=2) }}"
+    action: shell_command.write_todo_json
+mode: single
+variables:
+  lists:
+    - todo.steffen
+    - todo.steffi
+    - todo.jason
+    - todo.tyler
+    - todo.neela
+  results: {}

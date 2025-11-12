@@ -1,0 +1,77 @@
+type: sections
+max_columns: 4
+title: Steffen
+path: steffen
+icon: mdi:human-male
+sections:
+  - type: grid
+    cards:
+      - type: heading
+        heading: Steffen
+        heading_style: title
+      - type: custom:auto-entities
+        card:
+          type: entities
+          title: Steffens Aufgaben
+        filter:
+          include:
+            - entity_id: todo.steffen
+        sort:
+          method: attribute
+          attribute: due_date
+          numeric: true
+          reverse: false
+          additional_sort:
+            - method: name
+              reverse: true
+              pattern: ^Bewerte:.*
+            - method: attribute
+              attribute: description
+              numeric: true
+              reverse: true
+              pattern: Score:(\d+)
+      - type: iframe
+        url: /local/todo_tasks.json
+        aspect_ratio: 30%
+      - type: custom:config-template-card
+        entities:
+          - sensor.file
+        card:
+          type: entities
+          title: Steffens Aufgaben
+          show_header_toggle: false
+          entities: |-
+            [[[
+              // JSON aus dem File-Sensor parsen
+              let data = {};
+              try {
+                data = JSON.parse(states['sensor.file'].state);
+              } catch(e) {
+                return [{ name: '⚠️ JSON-Parsing Error', icon: 'mdi:alert-circle' }];
+              }
+              // Liste für 'steffen' und nur 'needs_action'
+              let tasks = (data.steffen || []).filter(t => t.status === 'needs_action');
+              // Jede Aufgabe in eine Entity-Definition umwandeln
+              return tasks.map(t => ({
+                // was in der Entity-Liste steht
+                name: t.summary + (t.due ? ` (fällig: ${t.due})` : ''),
+                icon: 'mdi:checkbox-blank-outline',
+                tap_action: {
+                  action: 'call-service',
+                  service: 'todo.complete_item',
+                  service_data: {
+                    entity_id: 'todo.steffen',
+                    item_id: t.uid
+                  }
+                }
+              }));
+            ]]]
+      - type: iframe
+        url: /local/steffen_tasks.html
+        aspect_ratio: "40"
+        grid_options:
+          columns: full
+          rows: 11
+      - display_order: none
+        type: todo-list
+        entity: todo.steffen

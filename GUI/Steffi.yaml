@@ -1,0 +1,39 @@
+type: sections
+max_columns: 4
+title: Steffi
+path: steffi
+icon: mdi:human-female
+sections:
+  - type: grid
+    cards:
+      - type: heading
+        heading: Steffi
+        heading_style: title
+      - display_order: none
+        type: todo-list
+        entity: todo.steffi
+        hide_create: true
+      - type: custom:auto-entities
+        card:
+          type: entities
+          title: Steffis Aufgaben
+        filter:
+          include:
+            - entity_id: todo.steffi
+        sort:
+          method: attribute
+          attribute: due_date
+          numeric: true
+          reverse: false
+          additional_sort:
+            - method: name
+              reverse: true
+              pattern: ^Bewerte:.*
+            - method: attribute
+              attribute: description
+              numeric: true
+              reverse: true
+              pattern: Score:(\d+)
+      - type: iframe
+        url: /local/steffi_tasks.html
+        aspect_ratio: 40%
